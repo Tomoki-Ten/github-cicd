@@ -1,6 +1,6 @@
 name: Environments
 on:
-  workflow_dispatch:
+  workflow_dispatch: # Github側で手動実行：gh workflow run environments.yml
     inputs:
       environmet-name:
         type: environment
